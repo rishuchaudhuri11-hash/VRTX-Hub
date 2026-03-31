@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "HGZPF_qh6ZgI4oEG8In48"
+uri = "file://artifacts/vrtx-platform/assets/images/icon.png"
+type = "image"
+title = "VRTX platform app icon"
+
+[[generated]]
+id = "KFZn9LfwVbUDtKPql5DS1"
+uri = "file://artifacts/vrtx-platform/assets/images/splash-icon.png"
+type = "image"
+title = "VRTX splash screen"
