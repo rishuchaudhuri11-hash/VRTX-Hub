@@ -28,6 +28,10 @@ function NativeTabLayout() {
         <Icon sf={{ default: "star", selected: "star.fill" }} />
         <Label>VIP</Label>
       </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="ai">
+        <Icon sf={{ default: "cpu", selected: "cpu.fill" }} />
+        <Label>AI</Label>
+      </NativeTabs.Trigger>
       <NativeTabs.Trigger name="about">
         <Icon sf={{ default: "person", selected: "person.fill" }} />
         <Label>About</Label>
@@ -119,6 +123,18 @@ function ClassicTabLayout() {
               <SymbolView name="star.fill" tintColor={color} size={24} />
             ) : (
               <Feather name="star" size={22} color={color} />
+            ),
+        }}
+      />
+      <Tabs.Screen
+        name="ai"
+        options={{
+          title: "AI",
+          tabBarIcon: ({ color }) =>
+            isIOS ? (
+              <SymbolView name="cpu.fill" tintColor={color} size={24} />
+            ) : (
+              <Feather name="cpu" size={22} color={color} />
             ),
         }}
       />
